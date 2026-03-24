@@ -1,0 +1,35 @@
+{
+    "name": "0-snap-score318",
+    "version": "0.0.1-security",
+    "description": "security holding package",
+    "repository": "npm/security-holder",
+    "_id": "0-snap-score318@0.0.1-security",
+    "_integrity": "sha512-+C4w0/HqByVxZ+H3i/eFwrawB7eNzpXnD2ufh/4T//oNaWxNMMeRzIf6C5VK8i7PfqsYyV/UdyPSgYIeIizKYw==",
+    "_resolved": "/tmp/tmp-8-QPqd1SJJSQTS",
+    "_from": "file:/tmp/tmp-8-QPqd1SJJSQTS",
+    "dist": {
+        "tarball": "https://registry.npmjs.org/0-snap-score318/-/0-snap-score318-0.0.1-security.tgz",
+        "integrity": "sha512-+C4w0/HqByVxZ+H3i/eFwrawB7eNzpXnD2ufh/4T//oNaWxNMMeRzIf6C5VK8i7PfqsYyV/UdyPSgYIeIizKYw==",
+        "shasum": "5d10a60abacb05aabbefed11eb31a4c2417aa44f",
+        "fileCount": 2,
+        "unpackedSize": 436,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEpkH0cY7xF9LBAL51DHRvSIKFYt3+eBKMruzvMjL5zyAiBVSXsbJhdHNYuTgSalwyHI6vdxBg9AK4aLJMVOF6KtSw=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJj9n62ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmq9dg//c44R22RDEfxpZuY6+bCFqK247WscruQUG+pZXgYX1BXq4ogv\r\nysHI1gCOkiWouLq8whqwmqHwVaP41rArebOvBTNvBLceHuwND0cTdcTmMulu\r\nmoJRZgLCtcVSC1yBdhRM1cnvNw7SoRQOV0Ld5mqH95XoD43WY+zg48WyMQAA\r\ndoLs0Sy6u0LpRf8uznhoymcoyHSkCTpINS/9RHMF4cG+LFNMFNWJCj3ZmTrq\r\ngBqsGAX4y/Ydoa6tx2VSHyxFWnxhelhM8dynUW1b1VTFzCecrR2onzDCKjT5\r\n3T80QJ/21uC3yDlrrdB7OUiT16J0Bo05Fs5+rd/QwPaw+Tm4bhCujjZOEykA\r\nkTkAiXphsKnxnZwOIVh9rlPYRS+A8a9l7SUtSB1GNERYM+dkYeeR2ypr5LIy\r\nCQ6ZhPfQr5965PIDj7MxDfXg7kkZ6zGHAi3tqg/TGWdw3GfpHhTzQp1CjznG\r\nbe+uirMXQSVnDwhiZZKZJnRz45792+Z/RKfsKZl3o7EKwGIlUXd+hG9lcxeQ\r\n2+JuopFhM+8IDIh0w3UAwPvXZvTzyo83tPyXnXmAnVmAVMlMGTLnGNcZgJfk\r\n13O/fAhW0QxciUNb0VHXeU+C1v2A1bskBZHgkxW6aLPPDh9AVs0ANlKLmjrH\r\nO2OVGPHELOE0lwzZaPJTkKJ06fwSclMv3VY=\r\n=n2Kj\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "npm",
+        "email": "npm@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0-snap-score318_0.0.1-security_1677098677981_0.8183263146190838"
+    },
+    "_hasShrinkwrap": false
+}

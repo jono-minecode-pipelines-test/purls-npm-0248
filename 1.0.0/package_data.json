@@ -1,0 +1,53 @@
+{
+    "name": "-sindh-it-_c.l.i-_-calculator_----",
+    "version": "1.0.0",
+    "description": "Simple calculator ",
+    "main": "main.js",
+    "type": "module",
+    "bin": {
+        "-sindh-it-_c.l.i-_-calculator_----": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-sindh-it-_c.l.i-_-calculator_----@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-LZRmVEicqBVrOt+5kAGUygl9JHf/7YAXiWDenPzjoKWcDgmYmgHTHQjO8aRgWvQSc99KJlqgGgSr0SLqLSSzfg==",
+        "shasum": "e8c5111450c86a7b625e67f47fff4d3027b35207",
+        "tarball": "https://registry.npmjs.org/-sindh-it-_c.l.i-_-calculator_----/-/-sindh-it-_c.l.i-_-calculator_-----1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14980,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICT4hUu4n+6NRa9Y1DPxs4NMQFTkf3yyuzxKguFinMfRAiAhlRnIPXB/PpHuCVu+oP362XvY7ySoP9KFhDcDSbHx+A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "adeen6421",
+        "email": "adeenkhan6421@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "adeen6421",
+            "email": "adeenkhan6421@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-sindh-it-_c.l.i-_-calculator_----_1.0.0_1711032239114_0.5177558292472946"
+    },
+    "_hasShrinkwrap": false
+}
