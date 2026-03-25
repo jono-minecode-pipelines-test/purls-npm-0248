@@ -1,0 +1,51 @@
+{
+    "name": "-gbootstrap",
+    "version": "1.0.0",
+    "description": "@satoki00",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "postinstall": "node index.js"
+    },
+    "keywords": [
+        "hack"
+    ],
+    "author": {
+        "name": "Satoki",
+        "email": "t.satoki111@gmail.com",
+        "url": "https://github.com/satoki"
+    },
+    "license": "ISC",
+    "_id": "-gbootstrap@1.0.0",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-MJvgUUTqTnZiDzfmskQkpEBcDhvMZ6635AvKW8ps0vgHbIBYbMHi68/p4Wv9NxM83GLBri1k1vAfzSeCZdJmpw==",
+        "shasum": "6028e69706d2b478f6df581b393dfa275867582f",
+        "tarball": "https://registry.npmjs.org/-gbootstrap/-/-gbootstrap-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 682,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICK7S14jOy/+UET+8TT7PW/PYk/fmlEzFkpyq1pLdEvVAiEAx1rCTodJqvrMyU1Dv1yZ8yWCFjJB9X9obsQlf+pzFj4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "satoki00",
+        "email": "t.satoki111@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "satoki00",
+            "email": "t.satoki111@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-gbootstrap_1.0.0_1721274211215_0.6570148826412343"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,49 @@
+{
+    "name": "-mfxp",
+    "version": "0.0.0-rc.0",
+    "description": "go away",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "globalthis": "^1.0.2",
+        "react-router-dom": "^5.2.0"
+    },
+    "_id": "-mfxp@0.0.0-rc.0",
+    "_nodeVersion": "16.0.0",
+    "_npmVersion": "7.10.0",
+    "dist": {
+        "integrity": "sha512-ZJfK8glH2SvBExirJON1XlWyJD0Kyl1HyrQmfZzNE91OXjHP5Hu1bbAAf64RaPFpOVZ+Ai8Tbov/QATBlmQmkQ==",
+        "shasum": "c16408dbb06e7b82cd9dae31b3946382da02f263",
+        "tarball": "https://registry.npmjs.org/-mfxp/-/-mfxp-0.0.0-rc.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1945,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgyg/+CRA9TVsSAnZWagAAL5MP/j+TqwvIBRepWC42dYoe\ntjC3mXbgDLF0AFZZHYjTCGKx8aAtb4xcEKbpXN6I+BSS71iwzNzMqAJ9Ff8p\nMCjI1Pw/tUriDFSajq7QeBP1qxgNjAqE26x38qbZQGm1wfH5oGAXKJ2DGiMC\naKknePpUxjrt86nXFC55phwx9qP61Q6NjgmZDwd6hX3LXlJB87bcenUHrhnf\nrEzXz1LCYAA0ft71hE7zA91y2gS4lAr883Mmjrvo4D3xahZxKBwHhfMTq8or\nk5wtcLIn2MBm9tZ/mnV3in+/k417/oUrmK4M++KEDaFkEdds1QN/MjWS/laP\nxXe04bDwk4lpcV68BLtWvQgQh8Ng9Hesc/kEfYhxwlC3G8NeCUCw3Y4P+AT6\nBhxmLYqCyKELcDMHF247EDFIb+NHPjowlzTTdNMal7Ik2nGWp98kXzO7uWhv\nptUEhBrb+BASxuE5xZMBvwHS8EME+/LKeBiLoUvjOUJoNy12AoqiNV14QAjZ\ndCmovXwzjlgU+3EOmmC5tMRDlc76oJ9TBb8V3Zb+Wf5YmuPYRyySs9tQP/kc\nV97ZwpnST4HES7a1q21ktZ1BULB5cxikRUVqSIik6ddg8o/eHNx4CADC2hvj\n0dj8ER9aP6BLUKf+jfp3AiVd5EMOyRWngx9J3VfwfCZcr6yLDSb78dbC+uXS\ncy6R\r\n=SvdB\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDBTVfhGq0e3iTpEASw5kMa4G0zFRvWwKDqv3jx+RJNHgIgBUnEYWd5/a4a19cszWZPKOqZmnxkvHCp5UF8ildestk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mlmfxp",
+        "email": "mlmfxp@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mlmfxp",
+            "email": "mlmfxp@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-mfxp_0.0.0-rc.0_1623855101930_0.5848435152742191"
+    },
+    "_hasShrinkwrap": false
+}
